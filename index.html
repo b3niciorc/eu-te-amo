@@ -1,0 +1,327 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Para Rikelly 💜</title>
+
+<!-- FONTES -->
+<link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+
+<style>
+    body {
+        margin: 0;
+        font-family: 'Poppins', sans-serif;
+        background: #f3e8ff;
+        color: #4a256f;
+        overflow-x: hidden;
+    }
+
+    header {
+        background: linear-gradient(135deg, #b47bff, #8a4fff);
+        padding: 80px 20px 120px 20px;
+        text-align: center;
+        color: white;
+        position: relative;
+        overflow: hidden;
+    }
+
+    header h1 {
+        font-family: 'Great Vibes', cursive;
+        font-size: 4.3rem;
+        margin: 0;
+    }
+
+    #textoDigitado {
+        margin-top: 15px;
+        font-size: 1.5rem;
+        min-height: 70px;
+        white-space: pre-wrap;
+    }
+
+    .cursor {
+        display: inline-block;
+        width: 10px;
+        background: white;
+        animation: blink .7s infinite;
+        height: 22px;
+        vertical-align: middle;
+    }
+
+    @keyframes blink {
+        0% {opacity: 1;}
+        50% {opacity: 0;}
+        100% {opacity: 1;}
+    }
+
+    #animacaoCursiva {
+        margin-top: 35px;
+        width: 100%;
+        display: flex;
+        justify-content: center;
+    }
+
+    #animacaoCursiva svg {
+        width: 90%;
+        max-width: 800px;
+    }
+
+    #cursiveName {
+        stroke-dasharray: 1600;
+        stroke-dashoffset: 1600;
+        animation: escrever 6s ease forwards;
+    }
+
+    @keyframes escrever {
+        0% { stroke-dashoffset: 1600; stroke: #fff; filter: url(#glow); }
+        50% { stroke: #f7d6ff; filter: url(#glow); }
+        100% { stroke-dashoffset: 0; stroke: #ffffff; filter: url(#glow); }
+    }
+
+    section {
+        max-width: 900px;
+        margin: 60px auto;
+        padding: 30px;
+        background: #fff;
+        border-radius: 16px;
+        box-shadow: 0 8px 22px rgba(0,0,0,0.12);
+        transition: all 1.2s ease;
+        opacity: 0;
+        transform: translateY(40px);
+    }
+
+    section.mostrar {
+        opacity: 1;
+        transform: translateY(0);
+        transition: all 1.2s ease;
+    }
+
+    section h2 {
+        text-align: center;
+        font-family: 'Great Vibes', cursive;
+        font-size: 3rem;
+        color: #7b38b9;
+    }
+
+    section p {
+        line-height: 1.9;
+        font-size: 1.15rem;
+        text-align: justify;
+    }
+
+    .btn {
+        display: block;
+        width: fit-content;
+        margin: 40px auto;
+        padding: 14px 32px;
+        font-size: 1.2rem;
+        color: white;
+        background: #8a4fff;
+        border-radius: 40px;
+        cursor: pointer;
+        transition: .3s;
+    }
+
+    .btn:hover {
+        background: #6d24d1;
+        transform: scale(1.05);
+    }
+
+    #surpresa {
+        display: none;
+        margin-top: 40px;
+        text-align: center;
+    }
+
+    #surpresa h3 {
+        font-family: 'Great Vibes', cursive;
+        font-size: 2.8rem;
+        color: #6d24d1;
+    }
+
+    footer {
+        margin-top: 80px;
+        padding: 40px;
+        background: #8a4fff;
+        color: white;
+        text-align: center;
+        font-family: 'Great Vibes', cursive;
+        font-size: 2rem;
+    }
+
+    /* CORAÇÕES ARREDONDADOS E BRILHANTES */
+    .floatingHeart {
+        position: fixed;
+        width: 20px;
+        height: 20px;
+        background: #9b30ff;
+        pointer-events: none;
+        z-index: 9999;
+        transform: rotate(-45deg);
+        filter: drop-shadow(0 0 6px #c06eff);
+    }
+
+    .floatingHeart::before,
+    .floatingHeart::after {
+        content: '';
+        position: absolute;
+        width: 20px;
+        height: 20px;
+        background: #9b30ff;
+        border-radius: 50%;
+    }
+
+    .floatingHeart::before { top: -10px; left: 0; }
+    .floatingHeart::after { top: 0; left: 10px; }
+
+</style>
+</head>
+
+<body>
+<header>
+    <h1>Para minha Rikelly 💜</h1>
+    <div id="textoDigitado"></div><span class="cursor"></span>
+
+    <div id="animacaoCursiva">
+        <svg viewBox="0 0 800 200">
+            <defs>
+                <filter id="glow">
+                    <feGaussianBlur stdDeviation="4" result="coloredBlur"/>
+                    <feMerge>
+                        <feMergeNode in="coloredBlur"/>
+                        <feMergeNode in="SourceGraphic"/>
+                    </feMerge>
+                </filter>
+            </defs>
+            <text id="cursiveName"
+                  x="50%" y="50%"
+                  text-anchor="middle"
+                  dominant-baseline="middle"
+                  fill="none"
+                  stroke="#fff"
+                  stroke-width="3"
+                  font-size="120"
+                  font-family="Great Vibes, cursive">
+                Rikelly
+            </text>
+        </svg>
+    </div>
+</header>
+
+<section>
+    <h2>💜 Obrigado por tudo, meu amor</h2>
+    <p>
+        Rikelly, eu queria que você soubesse que cada pequeno gesto seu deixa uma marca enorme em mim.
+        Tudo o que você já fez e faz por mim até as coisas que talvez ache pequenas se tornam
+        gigantes no meu coração. É como se cada palavra sua, cada mensagem, cada detalhe, fosse
+        um lembrete constante do quanto eu tenho sorte de ter você na minha vida.
+    </p>
+    <p>
+        Você me ajuda a crescer, a entender o mundo, a entender a mim mesmo. 
+        Me faz querer ser alguém melhor, alguém mais forte, alguém capaz de te dar 
+        o carinho que você merece. E eu agradeço, de verdade, por existir na minha vida.
+    </p>
+</section>
+
+<section>
+    <h2>🌙 A distância e a idade… mas também a fé em nós</h2>
+    <p>
+        Às vezes a distância pesa, às vezes a idade parece um obstáculo, e eu sei que não é sempre fácil.
+        Mas a verdade é que nada disso diminui o que sinto por você. Somos jovens, sim 16 anos
+        mas isso não tira a sinceridade do que carregamos dentro do peito. O que sentimos é real.
+    </p>
+    <p>
+        A distância pode até tentar atrapalhar, mas nunca será maior que a vontade que tenho de te ter por perto.
+        E a idade? Ela não define nada além do momento da vida em que estamos. O que realmente importa é a nossa maturidade,
+        nossa sinceridade, nosso cuidado um com o outro, nosso jeito de enfrentar o mundo juntos.
+    </p>
+    <p>
+        Eu estou disposto a passar por qualquer dificuldade, por qualquer saudade, por qualquer espera.
+        Porque se a recompensa for você… tudo vale a pena.
+    </p>
+</section>
+
+<section>
+    <h2>💜 Para sempre vale a pena quando é com você</h2>
+    <p>
+        Rikelly, você é a razão de muitos sorrisos meus. 
+        A calma que chega quando tudo parece bagunçado demais.
+        A certeza bonita no meio das incertezas da vida.
+    </p>
+    <p>
+        Eu quero caminhar ao seu lado mesmo com desafios, mesmo com medos, mesmo com o tempo testando a gente.
+        Não porque seja fácil, mas porque você é a pessoa com quem eu quero viver tudo isso.
+    </p>
+    <p>
+        Eu não quero perfeição.  
+        Eu quero você.  
+        E tudo o que vier junto.
+    </p>
+
+    <div class="btn" onclick="mostrarSurpresa()">Clique aqui, meu amor 💜</div>
+    <div id="surpresa">
+        <h3>Eu te amo, Rikelly. Muito mais do que as palavras conseguem explicar. 💜</h3>
+        <p>Esse site é só um pedacinho do tamanho do meu sentimento por você.</p>
+    </div>
+</section>
+
+<footer>
+    Para você, Rikelly… sempre você. 💜
+</footer>
+
+<script>
+/* DIGITAÇÃO */
+const texto = "Um pedacinho do que sinto por você, transformado em um lugar só nosso...";
+let i = 0;
+function digitar() {
+    if (i < texto.length) {
+        document.getElementById("textoDigitado").textContent += texto.charAt(i);
+        i++;
+        setTimeout(digitar, 60);
+    }
+}
+digitar();
+
+/* ANIMAÇÃO DAS SEÇÕES */
+const secoes = document.querySelectorAll("section");
+function mostrarSecoes() {
+    secoes.forEach(secao => {
+        const topo = secao.getBoundingClientRect().top;
+        if (topo < window.innerHeight - 70) {
+            secao.classList.add("mostrar");
+        }
+    });
+}
+window.addEventListener("scroll", mostrarSecoes);
+window.addEventListener("load", mostrarSecoes);
+
+/* CORAÇÕES LILÁS MÁGICOS */
+function mostrarSurpresa() {
+    const surpresa = document.getElementById("surpresa");
+    surpresa.style.display = "block";
+
+    for (let i = 0; i < 15; i++) {
+        const heart = document.createElement("div");
+        heart.classList.add("floatingHeart");
+        const size = 20 + Math.random() * 10;
+        heart.style.width = size + "px";
+        heart.style.height = size + "px";
+        heart.style.left = 50 + Math.random() * 100 - 50 + "%";
+        document.body.appendChild(heart);
+
+        const duration = 2000 + Math.random() * 1000;
+        // Animação: sobe e brilha
+        heart.animate([
+            { transform: `rotate(-45deg) translateY(0) scale(1)`, opacity: 0.8, filter: 'drop-shadow(0 0 6px #c06eff)' },
+            { transform: `rotate(-45deg) translateY(-250px) scale(1.5)`, opacity: 0, filter: 'drop-shadow(0 0 20px #ffb6ff)' }
+        ], {
+            duration: duration,
+            easing: 'ease-out'
+        });
+
+        setTimeout(() => heart.remove(), duration);
+    }
+}
+</script>
+</body>
+</html>
